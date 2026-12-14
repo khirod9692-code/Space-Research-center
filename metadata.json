@@ -1,0 +1,6 @@
+{
+  "name": "Space Research Center",
+  "description": "Interactive 3D universe explorer with logarithmic zoom, warp navigation, multi-spectrum shaders, and real-time astrophysical telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
